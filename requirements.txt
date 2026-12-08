@@ -1,0 +1,12 @@
+demoparser2==0.42.2
+numpy==2.0.2
+pandas==2.3.3
+polars==1.36.1
+pyarrow==21.0.0
+scipy==1.13.1
+scikit-learn==1.6.1
+statsmodels==0.14.6
+joblib==1.5.3
+matplotlib==3.9.4
+requests==2.32.5
+selenium==4.36.0
